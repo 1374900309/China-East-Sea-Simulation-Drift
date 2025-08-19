@@ -1,5 +1,5 @@
 
-# 🌊 China-East-Sea-Simulation-Drift# Japan_drifte
+# 🌊 China-East-Sea-Simulation-Drift
 
 ![Drift Simulation Result](./results/China_trajectory_glow30days1.png)
 
